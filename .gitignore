@@ -1,0 +1,26 @@
+# 晋江市虹启智信息咨询工作室
+# 飞扬研发中心
+# 负责人 吴赐虹
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 构建产物（exe/安装包不入库，按需在 Release 发布）
+installer/build/
+installer/dist/
+installer/dist-new/
+installer/_testinstall/
+installer/*.exe
+
+# 运行时数据与日志
+logs/
+data/
+snapshots/
+eula.json
+*.log
+
+# 临时
+_relaytest_data/
+*.tar.gz
+device.json \ndata.json
